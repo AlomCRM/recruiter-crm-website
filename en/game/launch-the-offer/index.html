@@ -5,14 +5,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Launch the Offer: the free recruiter game | JobDesk CRM</title>
-<meta name="description" content="Free game for recruiters: launch the offer envelope at the right candidate. 8 levels, special envelopes, explosives and a final boss. Works on desktop and mobile, no sign-up.">
+<meta name="description" content="Free game for recruiters: launch the offer envelope at the right candidate. 14 levels, collapsing pyramids, wrecking balls, moving walls, explosives and a final boss. Works on desktop and mobile, no sign-up.">
 <meta name="theme-color" content="#0b172a">
 <link rel="canonical" href="https://jobdeskcrm.com/en/game/launch-the-offer/">
 <link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/gioco/lancia-opportunita/">
 <link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/game/launch-the-offer/">
 <link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/gioco/lancia-opportunita/">
 <meta property="og:title" content="Launch the Offer: the free recruiter game">
-<meta property="og:description" content="Free game for recruiters: launch the offer envelope at the right candidate. 8 levels, special envelopes, explosives and a final boss. Works on desktop and mobile, no sign-up.">
+<meta property="og:description" content="Free game for recruiters: launch the offer envelope at the right candidate. 14 levels, collapsing pyramids, wrecking balls, moving walls, explosives and a final boss. Works on desktop and mobile, no sign-up.">
 <meta property="og:url" content="https://jobdeskcrm.com/en/game/launch-the-offer/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JobDesk CRM">
@@ -20,9 +20,9 @@
 <meta property="og:image" content="https://jobdeskcrm.com/assets/og-jobdesk-crm.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Launch the Offer: the free recruiter game">
-<meta name="twitter:description" content="Free game for recruiters: launch the offer envelope at the right candidate. 8 levels, special envelopes, explosives and a final boss. Works on desktop and mobile, no sign-up.">
+<meta name="twitter:description" content="Free game for recruiters: launch the offer envelope at the right candidate. 14 levels, collapsing pyramids, wrecking balls, moving walls, explosives and a final boss. Works on desktop and mobile, no sign-up.">
 <meta name="twitter:image" content="https://jobdeskcrm.com/assets/og-jobdesk-crm.png">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "VideoGame", "name": "Launch the Offer", "url": "https://jobdeskcrm.com/en/game/launch-the-offer/", "description": "Free game for recruiters: launch the offer envelope at the right candidate. 8 levels, special envelopes, explosives and a final boss. Works on desktop and mobile, no sign-up.", "inLanguage": "en", "genre": "Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "JobDesk CRM", "url": "https://jobdeskcrm.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jobdeskcrm.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Launch the Offer", "item": "https://jobdeskcrm.com/en/game/launch-the-offer/"}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "VideoGame", "name": "Launch the Offer", "url": "https://jobdeskcrm.com/en/game/launch-the-offer/", "description": "Free game for recruiters: launch the offer envelope at the right candidate. 14 levels, collapsing pyramids, wrecking balls, moving walls, explosives and a final boss. Works on desktop and mobile, no sign-up.", "inLanguage": "en", "genre": "Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "JobDesk CRM", "url": "https://jobdeskcrm.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jobdeskcrm.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Launch the Offer", "item": "https://jobdeskcrm.com/en/game/launch-the-offer/"}]}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800;900&display=swap">
@@ -103,7 +103,7 @@ main.wide{max-width:980px}.txt{max-width:760px;margin:0 auto}
 <h1>Launch the Offer: the recruiter game</h1>
 <p class="lead">Read the job offer, pull the slingshot and deliver the envelope to the right candidate. Watch out for the wrong profiles: every mistake costs you stars!</p></div>
 <div class="gwrap"><canvas id="g-canvas" width="960" height="540" aria-label="Game: launch the offer envelope at the right candidate"></canvas>
-<div id="g-overlay"><div class="gbox"><h2 id="g-ot"></h2><p id="g-ox"></p><div id="g-levels"></div><button class="btn" id="g-ob" type="button"></button><button class="btn sec" id="g-ob2" type="button"></button>
+<div id="g-overlay"><div class="gbox"><h2 id="g-ot"></h2><p id="g-ox"></p><div id="g-levels"></div><button class="btn" id="g-endless" type="button" style="display:none;margin:0 auto 8px"></button><button class="btn" id="g-ob" type="button"></button><button class="btn sec" id="g-ob2" type="button"></button>
 <div id="g-cta"></div></div></div></div>
 <p class="rot">For a better game, turn your phone sideways.</p>
 <div class="gbtns"><button type="button" id="g-restart">Restart level</button><button type="button" id="g-first">All levels</button><button type="button" id="g-mute">Sound: ON</button></div>
@@ -113,7 +113,7 @@ main.wide{max-width:980px}.txt{max-width:760px;margin:0 auto}
 <h2>Special envelopes</h2>
 <ul class="legend"><li><i style="background:#18a47a"></i><span>Standard: no power, but accurate.</span></li><li><i style="background:#f59e0b"></i><span>Express: tap while it flies to speed up.</span></li><li><i style="background:#8b5cf6"></i><span>Multi: tap in flight and it splits in three.</span></li><li><i style="background:#2563eb"></i><span>Premium: heavy, smashes through blocks.</span></li></ul>
 <p>Watch out for <strong>SPAM</strong> blocks: when hit they explode and push away everything around them, including the right candidates (and the wrong ones).</p>
-<p>There are 8 levels, each with a different job offer. Deliver the offer to unlock the next level; the more accurate you are and the fewer envelopes you use, the more stars you earn.</p>
+<p>There are 14 levels, each with a different job offer. Once you finish them there is Endless mode: brand-new pyramids that keep getting harder, for as long as your envelopes last. Deliver the offer to unlock the next level; the more accurate you are and the fewer envelopes you use, the more stars you earn.</p>
 <div class="box"><h3>Outside the game, the problem is the same</h3><p>Every day a recruiter has to find the right profile among dozens of candidates without forgetting a single follow-up. If you still do it with Excel and sticky notes, try our <a href="/en/tools/free-candidate-tracker/">free candidate tracker</a> or read the guide to the <a href="/en/guides/recruiting-pipeline-stages/">recruiting pipeline</a>.</p></div>
 <div class="cta"><h2>The right candidate, without launching anything</h2>
 <p>JobDesk CRM keeps candidates, pipeline, CVs and follow-ups in one program. Offline, €79 one-time, no subscription.</p>
@@ -155,24 +155,24 @@ var T={
  it:{level:'Livello',left:'Buste',points:'Punti',best:'Record',wanted:'Cercasi: ',start:'Gioca',title:'Lancia l\'Opportunità',intro:'Trascina la busta all\'indietro e lancia: consegna l\'offerta al candidato giusto!',
   won:'Offerta consegnata!',wonTxt:'Hai trovato il profilo giusto per «{j}».',next:'Livello successivo',lost:'Candidato sfuggito',lostTxt:'Hai finito le buste senza trovare il profilo giusto per «{j}».',retry:'Riprova il livello',
   allWon:'Hai assunto tutti!',allTxt:'Hai completato tutti i livelli. Stelle totali: {s}/{m}.',again:'Torna ai livelli',wrongHit:'Non è il profilo giusto',right:'ASSUNTO!',combo:'Colpo perfetto!',tip:'Tocca durante il volo per usare il potere della busta',
-  std:'Busta normale',dash:'Express: tocca in volo per accelerare',split:'Multipla: tocca in volo per dividerla in 3',heavy:'Premium: pesante, sfonda i blocchi',mute:'Audio',stars:'stelle',lock:'Bloccato',
+  std:'Busta normale',dash:'Express: tocca in volo per accelerare',split:'Multipla: tocca in volo per dividerla in 3',heavy:'Premium: pesante, sfonda i blocchi',mute:'Audio',stars:'stelle',lock:'Bloccato',endless:'Modalità infinita',round:'Round',roundDone:'Round {n} superato!',roundTxt:'Il prossimo sarà più difficile.',nextRound:'Round successivo',gameOver:'Fine corsa',overTxt:'Hai superato {n} round. Record: {b}.',retryEnd:'Riparti da capo',names:['La Piramide','Ponte tra le torri','Palla demolitrice','Il muro che si muove','La Fortezza','BOSS: la Piramide del CEO'],
   cta:'Ti piace trovare il candidato giusto? Prova <a href="/">JobDesk CRM</a> gratis per 14 giorni.',
-  jobs:['Sviluppatore Java','Account manager','Contabile','Project manager','HR manager','Data analyst','Grafico','Direttore HR'],
+  jobs:['Sviluppatore Java','Account manager','Contabile','Project manager','HR manager','Data analyst','Grafico','Direttore HR','Responsabile IT','Sales manager','Recruiter senior','Product manager','Direttore commerciale','Il CEO'],
   wrong:['Grafico','Barista','Elettricista','Magazziniere','Cuoco','Pasticcere','Idraulico','Fotografo','Giardiniere','Pilota','Sarto','Muratore']},
  en:{level:'Level',left:'Envelopes',points:'Score',best:'Best',wanted:'Wanted: ',start:'Play',title:'Launch the Offer',intro:'Drag the envelope back and launch it: deliver the offer to the right candidate!',
   won:'Offer delivered!',wonTxt:'You found the right profile for "{j}".',next:'Next level',lost:'Candidate got away',lostTxt:'You ran out of envelopes without finding the right profile for "{j}".',retry:'Retry level',
   allWon:'Everyone hired!',allTxt:'You completed every level. Total stars: {s}/{m}.',again:'Back to levels',wrongHit:'Wrong candidate',right:'HIRED!',combo:'Perfect shot!',tip:'Tap while flying to use the envelope power',
-  std:'Standard envelope',dash:'Express: tap in flight to speed up',split:'Multi: tap in flight to split into 3',heavy:'Premium: heavy, smashes blocks',mute:'Sound',stars:'stars',lock:'Locked',
+  std:'Standard envelope',dash:'Express: tap in flight to speed up',split:'Multi: tap in flight to split into 3',heavy:'Premium: heavy, smashes blocks',mute:'Sound',stars:'stars',lock:'Locked',endless:'Endless mode',round:'Round',roundDone:'Round {n} cleared!',roundTxt:'The next one will be harder.',nextRound:'Next round',gameOver:'Game over',overTxt:'You cleared {n} rounds. Best: {b}.',retryEnd:'Start again',names:['The Pyramid','Bridge between towers','Wrecking ball','The moving wall','The Fortress','BOSS: the CEO Pyramid'],
   cta:'Like finding the right candidate? Try <a href="/en/">JobDesk CRM</a> free for 14 days.',
-  jobs:['Java Developer','Account Manager','Accountant','Project Manager','HR Manager','Data Analyst','Graphic Designer','HR Director'],
+  jobs:['Java Developer','Account Manager','Accountant','Project Manager','HR Manager','Data Analyst','Graphic Designer','HR Director','IT Manager','Sales Manager','Senior Recruiter','Product Manager','Sales Director','The CEO'],
   wrong:['Designer','Barista','Electrician','Warehouse clerk','Chef','Pastry chef','Plumber','Photographer','Gardener','Pilot','Tailor','Builder']}
 }[LANG];
 var W=960,H=540,GROUND=480,ANCHOR={x:150,y:380},MAXPULL=90,VK=0.185;
 var cv=document.getElementById('g-canvas'),ctx=cv.getContext('2d');
-var COLORS={excel:'#1d9e6a',mail:'#3b82f6',postit:'#fbbf24',pdf:'#ef4444',csv:'#8b5cf6',cv:'#f97316',spam:'#1f2937'};
+var COLORS={excel:'#1d9e6a',mail:'#3b82f6',postit:'#fbbf24',pdf:'#ef4444',csv:'#8b5cf6',cv:'#f97316',spam:'#1f2937',mover:'#475569',ball:'#64748b'};
 var LABELS={excel:'EXCEL',mail:'MAIL',postit:'POST-IT',pdf:'PDF',csv:'CSV',cv:'CV',spam:'SPAM'};
 var SKINS=['#f6d2b0','#e8b98d','#c98f63','#8d5a3b','#f2c9a0'],HAIRS=['#2b1d12','#5a3a1c','#d9a441','#1f2937','#9a3412','#6b21a8'];
-var PAL=[['#6fd0f2','#e6f8ef',0],['#9ad8f5','#fff0d6',0],['#7fb7ee','#ffe3c4',0],['#ff9f6e','#ffe0a8',0],['#1b2a5c','#6a5acd',1],['#ffb199','#ffe9c7',0],['#4aa3df','#e0f7ef',0],['#2a1b4d','#c4568a',1]];
+var PAL=[['#6fd0f2','#e6f8ef',0],['#9ad8f5','#fff0d6',0],['#7fb7ee','#ffe3c4',0],['#ff9f6e','#ffe0a8',0],['#1b2a5c','#6a5acd',1],['#ffb199','#ffe9c7',0],['#4aa3df','#e0f7ef',0],['#2a1b4d','#c4568a',1],['#7fd1c7','#fff3c4',0],['#c3b1e1','#ffe1ef',0],['#0d1b3d','#2e5cb8',1],['#f2a65a','#ffd9a0',0],['#3a1c71','#d76d77',1],['#0b0f2a','#8b2a86',1]];
 /* kinds: [kind,cx,cy,w,h]; cands: [x,y,wrongIndexOrRight]  env: envelope types per throw */
 var LEVELS=[
  {job:0,env:['std','std','std'],blocks:[['excel',700,450,80,60],['mail',700,390,80,60]],cands:[[700,338,-1],[520,458,0]]},
@@ -182,10 +182,16 @@ var LEVELS=[
  {job:4,env:['std','split','heavy','dash'],blocks:[['excel',640,455,60,50],['postit',640,405,60,50],['mail',640,355,60,50],['excel',860,455,60,50],['postit',860,405,60,50],['mail',860,355,60,50],['pdf',750,322,320,16]],cands:[[750,292,-1],[750,458,5],[530,458,6]]},
  {job:5,env:['std','dash','std','split'],blocks:[['excel',760,455,60,50],['spam',760,405,50,50],['mail',760,355,60,50],['postit',640,455,60,50]],cands:[[860,458,-1],[640,408,7]]},
  {job:6,env:['std','split','heavy'],blocks:[['csv',700,445,60,70],['csv',860,445,60,70],['pdf',780,402,230,16],['spam',760,377,50,34]],cands:[[850,360,-1],[780,458,8],[560,458,9]]},
- {job:7,env:['std','heavy','split','dash'],blocks:[['spam',800,455,60,50],['csv',800,405,60,50],['excel',800,355,60,50],['mail',800,305,60,50],['postit',800,255,60,50],['excel',650,455,60,50],['mail',650,405,60,50],['postit',650,355,60,50]],cands:[[800,208,-1],[650,308,10],[930,458,11]]}
+ {job:7,env:['std','heavy','split','dash'],blocks:[['spam',800,455,60,50],['csv',800,405,60,50],['excel',800,355,60,50],['mail',800,305,60,50],['postit',800,255,60,50],['excel',650,455,60,50],['mail',650,405,60,50],['postit',650,355,60,50]],cands:[[800,208,-1],[650,308,10],[930,458,11]]},
+ {job:8,nm:0,env:['std','heavy','split','std'],pyr:[{x:770,rows:4,w:58,h:46,k:['excel','mail','postit','pdf','csv','cv']}],blocks:[],cands:[[770,273,-1],[580,458,2]]},
+ {job:9,nm:1,env:['std','heavy','dash','split'],pyr:[{x:660,rows:3,w:54,h:44,k:['csv','mail','excel','cv'],spam:[[0,1]]},{x:860,rows:3,w:54,h:44,k:['excel','postit','pdf','mail'],spam:[[0,1]]}],blocks:[['pdf',760,341,300,14]],cands:[[760,296,-1],[760,458,3]]},
+ {job:10,nm:2,env:['std','heavy','heavy','split'],pyr:[],blocks:[['csv',790,455,60,50],['mail',790,405,60,50],['excel',790,355,60,50]],hang:[{ax:640,ay:40,len:318,r:26}],cands:[[870,458,-1],[540,458,4]]},
+ {job:11,nm:3,env:['std','dash','heavy','split'],pyr:[{x:790,rows:3,w:56,h:46,k:['excel','mail','csv','pdf'],spam:[[1,0]]}],blocks:[],mover:[{x:630,y:330,w:18,h:170,ax:0,ay:90,per:260}],cands:[[790,319,-1],[930,458,6],[560,458,7]]},
+ {job:12,nm:4,env:['std','heavy','split','dash','std'],pyr:[{x:780,rows:5,w:46,h:40,k:['excel','mail','postit','pdf','csv','cv'],spam:[[0,1],[0,3],[2,1]]}],blocks:[],hang:[{ax:590,ay:30,len:290,r:24}],cands:[[780,257,-1],[480,458,8],[930,458,9]]},
+ {job:13,nm:5,boss:1,env:['std','heavy','heavy','split','dash'],pyr:[{x:790,rows:6,w:42,h:36,k:['excel','mail','postit','pdf','csv','cv'],spam:[[0,2],[0,3],[1,2],[3,1]]}],blocks:[],hang:[{ax:540,ay:30,len:300,r:26}],mover:[{x:640,y:340,w:18,h:150,ax:0,ay:80,per:280}],cands:[[790,241,-1],[460,458,10],[930,458,11]]}
 ];
-var engine,world,level=0,state='menu',bodies=[],cands=[],shots=[],tick=0,queue=[],thrown=0,wrong=0,won=false,score=0,pull=null,dragging=false,particles=[],floats=[],trail=[],waitT=0,clouds=[],best=0,shake=0,speed=1,slowT=0,stamp=null,ghosts=[],prog=[],muted=false,actx=null,stars=[],city=[];
-try{best=parseInt(localStorage.getItem('lancia-best')||'0',10)||0;prog=JSON.parse(localStorage.getItem('lancia-prog')||'[]');if(!Array.isArray(prog))prog=[];muted=localStorage.getItem('lancia-mute')==='1'}catch(e){}
+var endless=false,endRound=1,endBest=0,CUR=null,jit=true,curJob=0,engine,world,level=0,state='menu',bodies=[],cands=[],shots=[],tick=0,queue=[],thrown=0,wrong=0,won=false,score=0,pull=null,dragging=false,particles=[],floats=[],trail=[],waitT=0,clouds=[],best=0,shake=0,speed=1,slowT=0,stamp=null,ghosts=[],prog=[],muted=false,actx=null,stars=[],city=[];
+try{endBest=parseInt(localStorage.getItem('lancia-endbest')||'0',10)||0;best=parseInt(localStorage.getItem('lancia-best')||'0',10)||0;prog=JSON.parse(localStorage.getItem('lancia-prog')||'[]');if(!Array.isArray(prog))prog=[];muted=localStorage.getItem('lancia-mute')==='1'}catch(e){}
 for(var i=0;i<6;i++)clouds.push({x:Math.random()*W,y:30+Math.random()*130,s:.6+Math.random()*.8,v:.05+Math.random()*.12});
 for(i=0;i<60;i++)stars.push({x:Math.random()*W,y:Math.random()*330,r:.6+Math.random()*1.4,p:Math.random()*6});
 (function(){var x=-10,sd=7;function r(){sd=(sd*9301+49297)%233280;return sd/233280}while(x<W+40){var w=34+r()*50,h=60+r()*130;city.push({x:x,w:w,h:h,w2:r()});x+=w+2}})();
@@ -196,14 +202,36 @@ function tone(f1,f2,d,type,vol,delay){var a=ac();if(!a)return;var t=a.currentTim
 function noise(d,vol,lp){var a=ac();if(!a)return;var n=a.sampleRate*d,b=a.createBuffer(1,n,a.sampleRate),dt=b.getChannelData(0);for(var i=0;i<n;i++)dt[i]=(Math.random()*2-1)*(1-i/n);var s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();f.type='lowpass';f.frequency.value=lp||800;g.gain.value=vol||.2;s.buffer=b;s.connect(f);f.connect(g);g.connect(a.destination);s.start()}
 var sfx={launch:function(){tone(300,900,.25,'triangle',.12)},thud:function(v){noise(.12,Math.min(.3,.05*v),500)},pop:function(){tone(500,120,.18,'square',.1);noise(.1,.12,2000)},bomb:function(){noise(.5,.4,400);tone(120,30,.4,'sawtooth',.2)},
  win:function(){[523,659,784,1046].forEach(function(f,i){tone(f,0,.28,'triangle',.14,i*.1)})},lose:function(){tone(300,110,.5,'sawtooth',.1)},power:function(){tone(500,1500,.15,'square',.08)},wrong:function(){tone(220,140,.25,'square',.09)}};
+/* ---------- endless generator ---------- */
+function rng(seed){var s=Math.floor(seed)%2147483647;if(s<=0)s+=2147483646;return function(){s=s*16807%2147483647;return (s-1)/2147483646}}
+function genLevel(k,seed){
+  var R=rng(seed),ri=function(a,b){return a+Math.floor(R()*(b-a+1))};
+  var rows=Math.min(3+Math.floor(k/2),7),h=Math.min(46,Math.floor(250/rows)),w=Math.round(h*1.25),hw=rows*(w+1.5)/2,px=Math.round(930-hw),left=px-hw;
+  var kinds=['excel','mail','postit','pdf','csv','cv'];kinds.sort(function(){return R()-.5});
+  var nsp=Math.min(Math.floor(k/2),5),spam=[],tries=0;
+  while(spam.length<nsp&&tries++<60){var r=ri(0,rows-2),i=ri(0,rows-r-1);if(!spam.some(function(q){return q[0]===r&&q[1]===i}))spam.push([r,i])}
+  var pool=['heavy','split','dash','std'],env=['std','heavy'],n=1+Math.min(3,1+Math.floor(k/3));while(env.length<n+1+(k<3?1:0))env.push(pool[ri(0,3)]);
+  var L={job:ri(0,T.jobs.length-1),nm:null,env:env,pyr:[{x:px,rows:rows,w:w,h:h,k:kinds,spam:spam}],blocks:[],cands:[]};
+  var wx=left-110;
+  if(k>=2&&R()<.85){L.hang=[{ax:Math.round(left-70),ay:30,len:290,r:24}]}
+  if(k>=3&&R()<.75){L.mover=[{x:Math.round(left-150),y:340,w:18,h:150,ax:0,ay:80,per:ri(220,300)}];wx=left-240}
+  L.cands.push([px,Math.round(GROUND-rows*h-(rows-1)*.6-.3-24),-1]);
+  var nw=1+(k>=3?1:0)+(k>=6?1:0);for(var j=0;j<nw;j++){var x=wx-j*75;if(x>=330)L.cands.push([Math.round(x),458,ri(0,11)])}
+  if(L.cands.length<2)L.cands.push([Math.max(350,Math.round(left-100)),458,ri(0,11)]);
+  return L}
 /* ---------- level ---------- */
 function load(n){
   level=n;engine=Engine.create();world=engine.world;engine.positionIterations=10;engine.velocityIterations=8;
   bodies=[];cands=[];shots=[];tick=0;won=false;wrong=0;thrown=0;particles=[];floats=[];ghosts=[];trail=[];state='ready';waitT=0;shake=0;speed=1;slowT=0;stamp=null;pull=null;
-  var L=LEVELS[n];queue=L.env.slice();
+  var L=endless?CUR:LEVELS[n];queue=L.env.slice();curJob=jit?Math.floor(Math.random()*T.jobs.length):L.job;if(endless)curJob=L.job;
+  var jdx=(jit&&!endless)?Math.round(-20+Math.random()*26):0;
   Composite.add(world,Bodies.rectangle(W/2,GROUND+60,W*3,120,{isStatic:true,friction:.9,label:'ground'}));
-  L.blocks.forEach(function(b){var o=Bodies.rectangle(b[1],b[2],b[3],b[4],{label:b[0]==='spam'?'bomb':'block',friction:.7,frictionStatic:1,restitution:.05,density:b[0]==='spam'?.0012:.0016});o.kind=b[0];o.w=b[3];o.h=b[4];bodies.push(o);Composite.add(world,o)});
-  L.cands.forEach(function(c,i){var o=Bodies.circle(c[0],c[1],22,{label:'cand',friction:.6,restitution:.1,density:.0012});o.right=c[2]<0;o.role=o.right?T.jobs[L.job]:T.wrong[c[2]%T.wrong.length];o.skin=SKINS[(i*2+n)%SKINS.length];o.hair=HAIRS[(i*3+n)%HAIRS.length];o.dead=false;o.ph=Math.random()*6;cands.push(o);Composite.add(world,o)});
+  var bl=L.blocks.map(function(b){return [b[0],b[1]+jdx,b[2],b[3],b[4]]});(L.pyr||[]).forEach(function(p){p=Object.assign({},p,{x:p.x+jdx});for(var r=0;r<p.rows;r++){var nn=p.rows-r;for(var i=0;i<nn;i++){var sp=(p.spam||[]).some(function(q){return q[0]===r&&q[1]===i});bl.push([sp?'spam':p.k[(r+i*2)%p.k.length],p.x+(i-(nn-1)/2)*(p.w+1.5),GROUND-p.h/2-r*(p.h+.6)-.3,p.w,p.h])}}});
+  bl.forEach(function(b){var o=Bodies.rectangle(b[1],b[2],b[3],b[4],{label:b[0]==='spam'?'bomb':'block',friction:.7,frictionStatic:1,restitution:.05,density:b[0]==='spam'?.0012:.0016});o.kind=b[0];o.w=b[3];o.h=b[4];bodies.push(o);Composite.add(world,o)});
+  (L.hang||[]).forEach(function(h){h=Object.assign({},h,{ax:h.ax+jdx});var ball=Bodies.circle(h.ax,h.ay+h.len,h.r,{label:'block',friction:.4,restitution:.15,density:.006,frictionAir:.004});ball.kind='ball';ball.r=h.r;ball.ax=h.ax;ball.ay=h.ay;ball.noSettle=true;bodies.push(ball);Composite.add(world,ball);Composite.add(world,M.Constraint.create({pointA:{x:h.ax,y:h.ay},bodyB:ball,length:h.len,stiffness:1,render:{visible:false}}))});
+  (L.mover||[]).forEach(function(m){m=Object.assign({},m,{x:m.x+jdx});var o=Bodies.rectangle(m.x,m.y,m.w,m.h,{isStatic:true,friction:.5,label:'block'});o.kind='mover';o.w=m.w;o.h=m.h;o.mv=m;bodies.push(o);Composite.add(world,o)});
+  if(endless)float(W/2,150,T.round+' '+endRound,'#0b172a');else if(L.nm!=null)float(W/2,150,T.names[L.nm],L.boss?'#b42318':'#0b172a');
+  L.cands.forEach(function(c,i){var o=Bodies.circle(c[0]+jdx,c[1],22,{label:'cand',friction:.6,restitution:.1,density:.0012});o.right=c[2]<0;o.role=o.right?T.jobs[curJob]:T.wrong[(jit||endless?Math.floor(Math.random()*T.wrong.length):c[2])%T.wrong.length];o.skin=SKINS[(i*2+n)%SKINS.length];o.hair=HAIRS[(i*3+n)%HAIRS.length];o.dead=false;o.crown=!!(L.boss&&o.right);o.ph=Math.random()*6;cands.push(o);Composite.add(world,o)});
   Events.on(engine,'collisionStart',onCol);
   showOverlay(null);
 }
@@ -234,9 +262,9 @@ function fire(dx,dy){
 function power(){var s=shots.filter(function(b){return !b.used&&b.et!=='std'&&b.et!=='heavy'&&!b.small})[0];if(!s||state!=='flying')return;s.used=true;sfx.power();
   if(s.et==='dash'){Body.setVelocity(s,{x:s.velocity.x*1.7,y:s.velocity.y*1.7});burst(s.position.x,s.position.y,14,'fire')}
   if(s.et==='split'){var v=s.velocity,sp=Math.hypot(v.x,v.y),a=Math.atan2(v.y,v.x);[-.22,.22].forEach(function(da){var n=mkShot(s.position.x,s.position.y,'split',Math.cos(a+da)*sp,Math.sin(a+da)*sp,true);n.small=true;n.used=true});s.small=false;burst(s.position.x,s.position.y,10,'confetti')}}
-function settled(){var ok=true;bodies.concat(cands.filter(function(c){return !c.dead})).forEach(function(b){if(b.speed>.35||Math.abs(b.angularSpeed)>.02)ok=false});return ok}
+function settled(){var ok=true;bodies.concat(cands.filter(function(c){return !c.dead})).forEach(function(b){if(b.noSettle||b.isStatic)return;if(b.speed>.35||Math.abs(b.angularSpeed)>.02)ok=false});return ok}
 function step(){
-  tick++;Engine.update(engine,1000/60);
+  tick++;bodies.forEach(function(b){if(b.mv)Body.setPosition(b,{x:b.mv.x+b.mv.ax*Math.sin(tick*6.2832/b.mv.per),y:b.mv.y+b.mv.ay*Math.sin(tick*6.2832/b.mv.per)})});Engine.update(engine,1000/60);
   shots.forEach(function(s){if(s.position.x>W+250||s.position.y>H+250||s.position.x<-250){Composite.remove(world,s);s.gone=true}});
   var main=shots[0];if(main&&!main.gone&&state==='flying'){trail.push({x:main.position.x,y:main.position.y,t:main.et});if(trail.length>45)trail.shift()}
   shots=shots.filter(function(s){return !s.gone});
@@ -254,21 +282,28 @@ function step(){
 }
 function starsFor(){var s=3-wrong-(thrown>LEVELS[level].env.length-1?1:0);return Math.max(1,s)}
 function end(w){
-  state='over';var L=LEVELS[level],job=T.jobs[L.job];
+  state='over';var L=endless?CUR:LEVELS[level],job=T.jobs[curJob];
+  if(endless){if(w){if(endRound>endBest)endBest=endRound;try{localStorage.setItem('lancia-endbest',String(endBest));if(score>best){best=score;localStorage.setItem('lancia-best',String(best))}}catch(e){}if(score>best)best=score;
+      showOverlay({title:T.roundDone.replace('{n}',endRound),text:T.roundTxt+'  ·  '+T.points+': '+score,btn:T.nextRound,act:function(){endRound++;startRound()},btn2:T.again,act2:function(){menu(false)}})}
+    else{sfx.lose();var done=endRound-1;if(done>endBest){endBest=done;try{localStorage.setItem('lancia-endbest',String(endBest))}catch(e){}}showOverlay({title:T.gameOver,text:T.overTxt.replace('{n}',done).replace('{b}',endBest)+'  ·  '+T.points+': '+score,btn:T.retryEnd,act:startEndless,btn2:T.again,act2:function(){menu(false)}})}
+    return}
   if(w){var st=starsFor();if(!prog[level]||prog[level]<st)prog[level]=st;try{localStorage.setItem('lancia-prog',JSON.stringify(prog));if(score>best){best=score;localStorage.setItem('lancia-best',String(best))}}catch(e){}if(score>best)best=score;
     var last=level>=LEVELS.length-1,tot=prog.reduce(function(a,b){return a+(b||0)},0);
     showOverlay({title:last?T.allWon:T.won,text:(last?T.allTxt.replace('{s}',tot).replace('{m}',LEVELS.length*3):T.wonTxt.replace('{j}',job))+'  '+'★'.repeat(st)+'☆'.repeat(3-st)+'  ·  '+T.points+': '+score,btn:last?T.again:T.next,act:last?function(){menu(false)}:function(){load(level+1)},cta:last,btn2:last?null:T.again,act2:function(){menu(false)}});
   } else {sfx.lose();showOverlay({title:T.lost,text:T.lostTxt.replace('{j}',job),btn:T.retry,act:function(){load(level)},btn2:T.again,act2:function(){menu(false)}})}
 }
-function menu(init){
+function startRound(){CUR=genLevel(endRound-1,Math.floor(Math.random()*1e9)+1);load(endRound-1)}
+function startEndless(){endless=true;endRound=1;score=0;startRound()}
+function menu(init){endless=false;
   state='menu';var el=document.getElementById('g-overlay'),grid=document.getElementById('g-levels');grid.textContent='';
   LEVELS.forEach(function(L,i){var b=document.createElement('button');b.et='button';var unlocked=i===0||prog[i-1]>0;b.className='lv'+(unlocked?'':' lock');
-    var s=prog[i]||0;b.innerHTML='<b>'+(i+1)+'</b><span>'+(unlocked?('★'.repeat(s)+'☆'.repeat(3-s)):'🔒')+'</span>';b.disabled=!unlocked;b.setAttribute('aria-label',T.level+' '+(i+1));b.onclick=function(){score=0;load(i)};grid.appendChild(b)});
+    var s=prog[i]||0;b.innerHTML='<b>'+(i+1)+'</b><span>'+(unlocked?('★'.repeat(s)+'☆'.repeat(3-s)):'🔒')+'</span>';b.disabled=!unlocked;b.setAttribute('aria-label',T.level+' '+(i+1));b.onclick=function(){endless=false;score=0;load(i)};grid.appendChild(b)});
   document.getElementById('g-ot').textContent=T.title;document.getElementById('g-ox').textContent=T.intro;
+  var eb=document.getElementById('g-endless');eb.style.display=init===true?'none':'inline-block';eb.textContent='∞ '+T.endless+(endBest?' ('+T.best+': '+endBest+')':'');eb.onclick=startEndless;
   var ob=document.getElementById('g-ob');document.getElementById('g-ob2').style.display='none';document.getElementById('g-cta').style.display='none';
   if(init===true){grid.style.display='none';ob.style.display='inline-block';ob.textContent=T.start;ob.onclick=function(){menu(false)};el.classList.remove('fx')}else{grid.style.display='grid';ob.style.display='none';el.classList.add('fx')}
   el.style.display='flex'}
-function showOverlay(o){var el=document.getElementById('g-overlay'),grid=document.getElementById('g-levels');if(!o){el.style.display='none';return}
+function showOverlay(o){var el=document.getElementById('g-overlay'),grid=document.getElementById('g-levels');document.getElementById('g-endless').style.display='none';if(!o){el.style.display='none';return}
   grid.style.display='none';el.classList.add('fx');document.getElementById('g-ot').textContent=o.title;document.getElementById('g-ox').textContent=o.text;
   var b=document.getElementById('g-ob');b.style.display='inline-block';b.textContent=o.btn;b.onclick=o.act;
   var b2=document.getElementById('g-ob2');if(o.btn2){b2.style.display='inline-block';b2.textContent=o.btn2;b2.onclick=o.act2}else b2.style.display='none';
@@ -288,11 +323,16 @@ function bg(){
   ctx.fillStyle=night?'#17604d':'#7ccfa5';ctx.beginPath();ctx.moveTo(300,GROUND);ctx.quadraticCurveTo(560,320,820,GROUND);ctx.quadraticCurveTo(900,430,960,GROUND);ctx.fill();
   ctx.fillStyle=night?'#0f7a58':'#18a47a';ctx.fillRect(0,GROUND,W,H-GROUND);ctx.fillStyle=night?'#2fa97f':'#4cc79a';ctx.fillRect(0,GROUND,W,10);ctx.fillStyle=night?'#0a4d39':'#0f7a58';ctx.fillRect(0,GROUND+36,W,H);
 }
-function drawBlock(b){ctx.save();ctx.translate(b.position.x,b.position.y);ctx.rotate(b.angle);
+function drawBlock(b){
+  if(b.kind==='ball'){ctx.strokeStyle='#3b2410';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(b.ax,b.ay);ctx.lineTo(b.position.x,b.position.y);ctx.stroke();ctx.fillStyle='#334155';ctx.beginPath();ctx.arc(b.ax,b.ay,6,0,7);ctx.fill();
+    var gr=ctx.createRadialGradient(b.position.x-b.r*.35,b.position.y-b.r*.35,2,b.position.x,b.position.y,b.r);gr.addColorStop(0,'#cbd5e1');gr.addColorStop(1,'#334155');ctx.fillStyle=gr;ctx.beginPath();ctx.arc(b.position.x,b.position.y,b.r,0,7);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.4)';ctx.lineWidth=2;ctx.stroke();
+    ctx.fillStyle='#fff';ctx.font='800 10px "DM Sans",Arial';ctx.textAlign='center';ctx.textBaseline='middle';ctx.save();ctx.translate(b.position.x,b.position.y);ctx.rotate(b.angle);ctx.fillText('NO',0,1);ctx.restore();return}
+  ctx.save();ctx.translate(b.position.x,b.position.y);ctx.rotate(b.angle);
   var w=b.w,h=b.h;ctx.fillStyle=COLORS[b.kind];rr(-w/2,-h/2,w,h,5);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.28)';ctx.lineWidth=2;ctx.stroke();
   if(b.kind==='spam'){ctx.fillStyle='#ef4444';ctx.fillRect(-w/2+4,-4,w-8,8);ctx.fillStyle='#fff';ctx.font='800 11px "DM Sans",Arial';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('SPAM',0,1);if(Math.sin(tick*.2)>0){ctx.fillStyle='#fbbf24';ctx.beginPath();ctx.arc(w/2-6,-h/2+6,3,0,7);ctx.fill()}}
+  else if(b.kind==='mover'){ctx.fillStyle='#fbbf24';for(var yy=-h/2+6;yy<h/2-6;yy+=22){ctx.fillRect(-w/2+2,yy,w-4,10)}}
   else{ctx.fillStyle='rgba(255,255,255,.22)';rr(-w/2+3,-h/2+3,w-6,Math.min(10,h/3),3);ctx.fill();
-    if(w>=50&&h>=40||w>=150){ctx.fillStyle=b.kind==='postit'?'#7a5a00':'#fff';ctx.font='700 '+(w>150?13:11)+'px "DM Sans",Arial,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(LABELS[b.kind],0,1)}}
+    if(w>=50&&h>=40||w>=150){ctx.fillStyle=b.kind==='postit'?'#7a5a00':'#fff';ctx.font='700 '+(w>150?13:11)+'px "DM Sans",Arial,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(LABELS[b.kind]||'',0,1)}}
   ctx.restore()}
 function face(r,skin,hair,mood,look){
   ctx.fillStyle=skin;ctx.beginPath();ctx.arc(0,0,r,0,7);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.2)';ctx.lineWidth=2;ctx.stroke();
@@ -307,8 +347,9 @@ function drawCand(c){var x=c.position.x,y=c.position.y,r=22;
   var look={ph:c.ph,dx:tgt?Math.max(-2,Math.min(2,(tgt.position.x-x)/60)):0,dy:tgt?Math.max(-1.5,Math.min(1.5,(tgt.position.y-y)/60)):0,worry:near};
   ctx.save();ctx.translate(x,y+Math.sin(tick*.06+c.ph)*.8);ctx.rotate(c.angle*.4);
   ctx.fillStyle='rgba(0,0,0,.18)';ctx.beginPath();ctx.ellipse(0,r+2,r*.9,5,0,0,7);ctx.fill();face(r,c.skin,c.hair,'idle',look);ctx.restore();
+  if(c.crown){ctx.save();ctx.translate(x,y-r-3+Math.sin(tick*.1)*1.5);ctx.fillStyle='#fbbf24';ctx.strokeStyle='#b45309';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-13,0);ctx.lineTo(-15,-14);ctx.lineTo(-6,-7);ctx.lineTo(0,-17);ctx.lineTo(6,-7);ctx.lineTo(15,-14);ctx.lineTo(13,0);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore()}
   var t=c.role;ctx.font='700 12px "DM Sans",Arial,sans-serif';var tw=ctx.measureText(t).width+14;
-  ctx.fillStyle='#0b172a';rr(x-tw/2,y-r-26,tw,19,9);ctx.fill();ctx.fillStyle='#fff';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(t,x,y-r-16.5)}
+  var ly=c.crown?-18:0;ctx.fillStyle='#0b172a';rr(x-tw/2,y-r-26+ly,tw,19,9);ctx.fill();ctx.fillStyle='#fff';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(t,x,y-r-16.5+ly)}
 function envelope(x,y,a,s,type){ctx.save();ctx.translate(x,y);ctx.rotate(a);ctx.scale(s,s);
   var seal=type==='dash'?'#f59e0b':type==='split'?'#8b5cf6':type==='heavy'?'#2563eb':'#18a47a',edge=type==='heavy'?'#1e3a8a':'#08785a';
   ctx.fillStyle=type==='heavy'?'#fef3c7':'#fff';rr(-17,-12,34,24,4);ctx.fill();ctx.strokeStyle=edge;ctx.lineWidth=2.4;ctx.stroke();
@@ -334,9 +375,9 @@ function render(){
   floats.forEach(function(f){ctx.globalAlpha=Math.min(1,f.l/30);ctx.font='800 18px Manrope,Arial,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=f.c;ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.strokeText(f.t,f.x,f.y);ctx.fillText(f.t,f.x,f.y);ctx.globalAlpha=1});
   if(stamp){var sc=Math.min(1,(110-stamp.l)/8)+Math.sin((110-stamp.l)*.3)*.04;ctx.save();ctx.translate(W/2,190);ctx.rotate(-.12);ctx.scale(sc,sc);ctx.globalAlpha=Math.min(1,stamp.l/20);ctx.font='900 78px Manrope,Arial,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineWidth=12;ctx.strokeStyle='#fff';ctx.strokeText(stamp.t,0,0);ctx.fillStyle='#e11d48';ctx.fillText(stamp.t,0,0);ctx.restore()}
   ctx.restore();
-  var jt=T.wanted+T.jobs[LEVELS[level].job];ctx.font='800 17px Manrope,Arial,sans-serif';var w=ctx.measureText(jt).width+36;
+  var jt=T.wanted+T.jobs[curJob];ctx.font='800 17px Manrope,Arial,sans-serif';var w=ctx.measureText(jt).width+36;
   ctx.fillStyle='rgba(255,255,255,.95)';rr(16,14,w,40,12);ctx.fill();ctx.strokeStyle='#18a47a';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#0b172a';ctx.textAlign='left';ctx.textBaseline='middle';ctx.fillText(jt,34,34);
-  ctx.font='700 13px "DM Sans",Arial,sans-serif';ctx.textAlign='left';var hs=T.level+' '+(level+1)+'/'+LEVELS.length+'  ·  '+T.points+' '+score;ctx.lineWidth=4;ctx.strokeStyle='rgba(11,23,42,.75)';ctx.strokeText(hs,18,72);ctx.fillStyle='#fff';ctx.fillText(hs,18,72);
+  ctx.font='700 13px "DM Sans",Arial,sans-serif';ctx.textAlign='left';var hs=endless?T.round+' '+endRound+'  ·  '+T.points+' '+score+'  ·  '+T.best+' '+endBest:T.level+' '+(level+1)+'/'+LEVELS.length+'  ·  '+T.points+' '+score;ctx.lineWidth=4;ctx.strokeStyle='rgba(11,23,42,.75)';ctx.strokeText(hs,18,72);ctx.fillStyle='#fff';ctx.fillText(hs,18,72);
   for(var i=0;i<queue.length;i++){envelope(W-40-i*42,34,-.15,.8,queue[i])}
   if(state==='flying'&&shots[0]&&!shots[0].used&&(shots[0].et==='dash'||shots[0].et==='split')){ctx.font='800 15px Manrope,Arial,sans-serif';ctx.textAlign='center';ctx.fillStyle='#fff';ctx.strokeStyle='rgba(11,23,42,.7)';ctx.lineWidth=4;var tx=T.tip;ctx.strokeText(tx,W/2,H-24);ctx.fillText(tx,W/2,H-24)}
 }
@@ -353,7 +394,7 @@ document.addEventListener('keydown',function(e){if(e.code==='Space'&&state==='fl
 document.getElementById('g-restart').onclick=function(){if(state!=='menu')load(level)};
 document.getElementById('g-first').onclick=function(){menu(false)};
 var mb=document.getElementById('g-mute');function mlabel(){mb.textContent=T.mute+': '+(muted?'OFF':'ON')}mlabel();mb.onclick=function(){muted=!muted;try{localStorage.setItem('lancia-mute',muted?'1':'0')}catch(e){}mlabel();if(!muted)ac()};
-window.__game={sim:function(n,dx,dy,maxTicks){load(n);score=0;if(!fire(dx,dy))return null;for(var i=0;i<(maxTicks||1500)&&state!=='over'&&state!=='ready';i++)step();return {won:won,wrong:wrong,state:state,ticks:i}},levels:LEVELS.length,load:load,fire:fire,power:power,step:step,state:function(){return state},menu:function(){menu(false)},dbg:function(){return {shots:shots.map(function(s){return [Math.round(s.position.x),Math.round(s.position.y),+s.speed.toFixed(1)]}),cands:cands.map(function(c){return [Math.round(c.position.x),Math.round(c.position.y),c.dead]}),bl:bodies.length}}};
+window.__game={jit:function(v){jit=v},simE:function(k,seed,dx,dy,mt){endless=true;endRound=k+1;CUR=genLevel(k,seed);load(k);score=0;if(!fire(dx,dy))return null;for(var i=0;i<(mt||1500)&&state!=='over'&&state!=='ready';i++)step();return {won:won,wrong:wrong,state:state}},sim:function(n,dx,dy,maxTicks){load(n);score=0;if(!fire(dx,dy))return null;for(var i=0;i<(maxTicks||1500)&&state!=='over'&&state!=='ready';i++)step();return {won:won,wrong:wrong,state:state,ticks:i}},levels:LEVELS.length,load:load,fire:fire,power:power,step:step,state:function(){return state},menu:function(){menu(false)},dbg:function(){return {shots:shots.map(function(s){return [Math.round(s.position.x),Math.round(s.position.y),+s.speed.toFixed(1)]}),cands:cands.map(function(c){return [Math.round(c.position.x),Math.round(c.position.y),c.dead]}),bl:bodies.length}}};
 menu(true);requestAnimationFrame(frame);
 })();
 </script>
