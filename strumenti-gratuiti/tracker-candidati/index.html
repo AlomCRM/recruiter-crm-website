@@ -8,6 +8,9 @@
 <meta name="description" content="Tracker candidati gratuito per recruiter: scarica il modello Excel o usa il tracker online nel browser. Senza registrazione, dati solo sul tuo PC, esporta in CSV.">
 <meta name="theme-color" content="#0b172a">
 <link rel="canonical" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/">
+<link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/">
+<link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/free-candidate-tracker/">
+<link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/">
 <meta property="og:title" content="Tracker candidati gratuito: modello Excel e tracker online">
 <meta property="og:description" content="Tracker candidati gratuito per recruiter: scarica il modello Excel o usa il tracker online nel browser. Senza registrazione, dati solo sul tuo PC, esporta in CSV.">
 <meta property="og:url" content="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/">
@@ -93,7 +96,7 @@ h2[id]{scroll-margin-top:80px}
 <body>
 <header class="topbar">
 <a class="brand" href="/"><span class="brand-mark">JD</span><span>JobDesk <strong>CRM</strong></span></a>
-<nav class="nav"><a href="/">Home</a><a class="btn" href="#" data-download-link>Scarica la prova</a></nav>
+<nav class="nav"><a href="/">Home</a><a class="lang" href="/en/tools/free-candidate-tracker/">EN</a><a class="btn" href="#" data-download-link>Scarica la prova</a></nav>
 </header>
 <main>
 <div class="crumbs"><a href="/">Home</a> › Tracker candidati gratuito</div>
@@ -160,8 +163,8 @@ h2[id]{scroll-margin-top:80px}
 <tr><td>In valutazione</td><td>Hai il CV o hai parlato con lui e stai decidendo</td></tr>
 <tr><td>Colloquio fissato</td><td>Colloquio in programma o già fatto</td></tr>
 <tr><td>Assunto</td><td>Ha accettato e iniziato</td></tr>
-<tr><td>Rifiutato</td><td>Non prosegue, per scelta tua o sua</td></tr>
-<tr><td>Non disponibile</td><td>Interessante ma non ora: da richiamare più avanti</td></tr></table>
+<tr><td>Rifiutato</td><td>Non prosegue, per scelta tua o sua. Se vuoi risentirlo più avanti, scrivilo nelle note con la data</td></tr>
+</table>
 <p>Sono le stesse fasi di partenza di JobDesk CRM: se un giorno importi i candidati, vengono riconosciute da sole.</p>
 <p>Per un quadro più completo leggi la guida alla <a href="/guide/pipeline-di-selezione/">pipeline di selezione</a>.</p>
 
@@ -212,7 +215,7 @@ const DOWNLOAD_URL="https://github.com/AlomCRM/recruiter-crm-updates/releases/do
 document.querySelectorAll('[data-download-link]').forEach(a=>a.href=DOWNLOAD_URL);
 </script><script>
 (function(){
-var KEY='jobdesk-tracker-v1', FASI=['Da contattare','Contattato','In valutazione','Colloquio fissato','Assunto','Rifiutato','Non disponibile'], DISPO=['Full onsite','Ibrido','Remoto'], FONTI=['LinkedIn','Segnalazione','Portale annunci','Sito aziendale','Altro'];
+var KEY='jobdesk-tracker-v1', FASI=['Da contattare','Contattato','In valutazione','Colloquio fissato','Assunto','Rifiutato'], DISPO=['Full onsite','Ibrido','Remoto'], FONTI=['LinkedIn','Segnalazione','Portale annunci','Sito aziendale','Fiera/Evento','Altro'];
 var data=[], filtro='';
 try{data=JSON.parse(localStorage.getItem(KEY)||'[]'); if(!Array.isArray(data)) data=[];}catch(e){data=[]}
 var $=function(id){return document.getElementById(id)};
@@ -237,7 +240,7 @@ function render(){
     tr.appendChild(el('td',[x.telefono,x.email].filter(Boolean).join(' · '))); tr.appendChild(el('td',x.ruolo||'')); tr.appendChild(el('td',x.citta||'')); tr.appendChild(el('td',x.dispo||''));
     var td=document.createElement('td'), s=document.createElement('select'); FASI.forEach(function(f){var o=el('option',f); o.value=f; if(f===x.fase) o.selected=true; s.appendChild(o)});
     s.setAttribute('aria-label','Fase di '+x.nome); s.onchange=function(){x.fase=s.value; save(); render()}; td.appendChild(s); tr.appendChild(td);
-    tr.appendChild(el('td',x.fonte||'')); var r=el('td',fmt(x.richiamo)); if(x.richiamo&&x.richiamo<oggi()&&x.fase!=='Assunto'&&x.fase!=='Rifiutato'&&x.fase!=='Non disponibile') r.className='late'; tr.appendChild(r);
+    tr.appendChild(el('td',x.fonte||'')); var r=el('td',fmt(x.richiamo)); if(x.richiamo&&x.richiamo<oggi()&&x.fase!=='Assunto'&&x.fase!=='Rifiutato') r.className='late'; tr.appendChild(r);
     tr.appendChild(el('td',x.note||''));
     var d=document.createElement('td'), b=el('button','Elimina','del'); b.type='button'; var step=0;
     b.onclick=function(){ if(step===0){step=1;b.textContent='Conferma?';setTimeout(function(){step=0;b.textContent='Elimina'},3000)} else {data=data.filter(function(y){return y.id!==x.id}); save(); render()} };
