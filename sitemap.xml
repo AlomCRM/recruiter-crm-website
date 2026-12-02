@@ -114,20 +114,72 @@
   </url>
   <url>
     <loc>https://jobdeskcrm.com/guide/gestire-candidature-senza-excel/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/gestire-candidature-senza-excel/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/manage-applications-without-excel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/gestire-candidature-senza-excel/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/guides/manage-applications-without-excel/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/gestire-candidature-senza-excel/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/manage-applications-without-excel/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/gestire-candidature-senza-excel/" />
   </url>
   <url>
     <loc>https://jobdeskcrm.com/guide/modelli-messaggi-candidati/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/modelli-messaggi-candidati/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/candidate-message-templates/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/modelli-messaggi-candidati/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/guides/candidate-message-templates/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/modelli-messaggi-candidati/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/candidate-message-templates/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/modelli-messaggi-candidati/" />
   </url>
   <url>
     <loc>https://jobdeskcrm.com/guide/scrivere-annuncio-di-lavoro/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/scrivere-annuncio-di-lavoro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/write-a-job-ad/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/scrivere-annuncio-di-lavoro/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/guides/write-a-job-ad/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/scrivere-annuncio-di-lavoro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/write-a-job-ad/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/scrivere-annuncio-di-lavoro/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/gioco/lancia-opportunita/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/gioco/lancia-opportunita/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/game/launch-the-offer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/gioco/lancia-opportunita/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/game/launch-the-offer/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/gioco/lancia-opportunita/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/game/launch-the-offer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/gioco/lancia-opportunita/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/free-candidate-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/tools/free-candidate-tracker/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/free-candidate-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/" />
   </url>
 </urlset>
