@@ -182,4 +182,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/free-candidate-tracker/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/tracker-candidati/" />
   </url>
+
+    <url>
+    <loc>https://jobdeskcrm.com/strumenti-gratuiti/generatore-ricerche-xray-linkedin/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-ricerche-xray-linkedin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-ricerche-xray-linkedin/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-ricerche-xray-linkedin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-ricerche-xray-linkedin/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/strumenti-gratuiti/generatore-annuncio-linkedin/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-annuncio-linkedin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/linkedin-job-post-generator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-annuncio-linkedin/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/tools/linkedin-job-post-generator/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-annuncio-linkedin/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/linkedin-job-post-generator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-annuncio-linkedin/" />
+  </url>
+      
 </urlset>
