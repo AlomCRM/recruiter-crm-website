@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>(function(){if(location.hostname==="alomcrm.github.io"){var path=location.pathname.replace(/^\/recruiter-crm-website/,"")||"/";location.replace("https://jobdeskcrm.com"+path+location.search+location.hash);}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn X-ray & boolean search generator (free) | JobDesk CRM</title>
+<meta name="description" content="Free X-ray and boolean string generator for recruiters: enter job titles, skills, location and exclusions and get a ready search for Google, Bing and LinkedIn.">
+<meta name="theme-color" content="#0b172a">
+<link rel="canonical" href="https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/">
+<link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-ricerche-xray-linkedin/">
+<link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/">
+<link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-ricerche-xray-linkedin/">
+<meta property="og:title" content="LinkedIn X-ray & boolean search generator (free)">
+<meta property="og:description" content="Free X-ray and boolean string generator for recruiters: enter job titles, skills, location and exclusions and get a ready search for Google, Bing and LinkedIn.">
+<meta property="og:url" content="https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JobDesk CRM">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://jobdeskcrm.com/assets/og-jobdesk-crm.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LinkedIn X-ray & boolean search generator (free)">
+<meta name="twitter:description" content="Free X-ray and boolean string generator for recruiters: enter job titles, skills, location and exclusions and get a ready search for Google, Bing and LinkedIn.">
+<meta name="twitter:image" content="https://jobdeskcrm.com/assets/og-jobdesk-crm.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "LinkedIn X-ray and boolean search generator", "url": "https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/", "description": "Free X-ray and boolean string generator for recruiters: enter job titles, skills, location and exclusions and get a ready search for Google, Bing and LinkedIn.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "JobDesk CRM", "url": "https://jobdeskcrm.com/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an X-ray search?", "acceptedAnswer": {"@type": "Answer", "text": "It is a search on Google or Bing limited to one site with the site: operator. For recruiters it finds public LinkedIn profiles without using LinkedIn's own search, even with a free account."}}, {"@type": "Question", "name": "Is the tool really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it is free, with no sign-up and no usage limits."}}, {"@type": "Question", "name": "Is my data saved or sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. The last six searches stay only on your device and you can remove them by clearing the site's data."}}, {"@type": "Question", "name": "Does it work with LinkedIn Recruiter?", "acceptedAnswer": {"@type": "Answer", "text": "Choose \"Plain boolean\": the string uses AND, OR and NOT without the site: operator and you can paste it into the keyword search. Syntax can vary by platform, so always check the result."}}, {"@type": "Question", "name": "Why do I get so few results?", "acceptedAnswer": {"@type": "Answer", "text": "The conditions are probably too tight. Remove a required skill, add other equivalent titles or widen the locations."}}, {"@type": "Question", "name": "Can I save the candidates I find?", "acceptedAnswer": {"@type": "Answer", "text": "The generator does not save them. With JobDesk CRM you can keep them in a pipeline with notes, reminders and messages, all offline on your PC."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jobdeskcrm.com/en/"}, {"@type": "ListItem", "position": 2, "name": "X-ray search generator", "item": "https://jobdeskcrm.com/en/tools/linkedin-xray-search-generator/"}]}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+<style>
+:root{--navy:#0b172a;--ink:#142033;--muted:#667085;--line:#e6eaf0;--bg:#f7f9fc;--blue:#08785a;--blue2:#18a47a;--mint:#e9f8f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.7;font-size:17px}
+a{color:var(--blue)}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;letter-spacing:-.03em}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:500}
+.brand-mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:linear-gradient(145deg,#1ab587,#08785a);color:#fff;font-weight:800;font-size:13px}
+.nav{display:flex;align-items:center;gap:14px;font-size:14px}
+.nav a{text-decoration:none;color:var(--ink)}
+.btn{display:inline-block;background:var(--blue2);color:#fff!important;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:13px}
+.btn:hover{background:var(--blue)}.btn.sec{background:#fff;color:var(--ink)!important;border:1px solid var(--line)}
+.nav .btn{padding:9px 15px;font-size:14px;color:#fff;background:var(--navy)}.nav .btn:hover{background:#122640}
+.lang{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-weight:700;font-size:12px}
+main{max-width:760px;margin:0 auto;padding:40px 20px 70px}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:0 0 14px;color:var(--navy)}
+h2{font-size:25px;line-height:1.3;margin:44px 0 10px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 6px;color:var(--navy)}
+.lead{font-size:19px;color:var(--muted)}
+.meta{font-size:14px;color:var(--muted);margin-bottom:26px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:26px 0}
+.box h3{margin-top:0}
+.cta{background:var(--navy);color:#fff;border-radius:16px;padding:28px;margin:40px 0}
+.cta h2{color:#fff;margin:0 0 8px;font-size:23px}.cta p{color:#c9d3e3;margin:0 0 16px}
+.cta .btn.sec{background:transparent;color:#fff!important;border-color:#3a4a66}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0;display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+code{overflow-wrap:anywhere}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--bg);color:var(--navy)}
+ul,ol{padding-left:22px}li{margin:6px 0}
+details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}
+footer{background:#071221;padding:28px 20px;text-align:center;color:#8290a0;font-size:14px}
+footer a{color:#9aabbc}footer a:hover{color:#fff}
+.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:620px;margin:auto;background:#fff;border:1px solid var(--line);box-shadow:0 8px 30px rgba(11,23,42,.18);border-radius:12px;padding:16px;font-size:14px;z-index:20}
+.cookie-banner.hidden{display:none}.cookie-banner p{margin:0 0 10px}
+.cookie-banner button{font:inherit;font-weight:700;border-radius:8px;padding:8px 14px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.cookie-banner #cookie-accept{background:var(--blue2);color:#fff;border-color:var(--blue2)}
+@media(max-width:600px){body{font-size:16px}.nav a:not(.btn):not(.lang){display:none}}
+.toc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 20px;margin:0 0 30px;font-size:15px}.toc b{display:block;margin-bottom:6px;color:var(--navy)}.toc ol{margin:0;padding-left:20px}.toc li{margin:3px 0}
+h2[id]{scroll-margin-top:80px}
+
+.tool{border:1px solid var(--line);border-radius:16px;padding:22px;margin:26px 0;background:#fff;box-shadow:0 6px 24px rgba(11,23,42,.06)}
+.tool h2{margin:0 0 4px}.tool .sub{color:var(--muted);font-size:15px;margin:0 0 16px}
+.counters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.counters button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+.counters button b{color:var(--blue)}.counters button.on{background:var(--mint);border-color:var(--blue2)}
+.form{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.form label{font-size:13px;font-weight:700;color:var(--navy);display:block}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;margin-top:3px}
+.form .full{grid-column:1/-1}.form .actions{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
+.form button,.tools button,.tools label.fbtn{font:inherit;font-weight:700;border-radius:11px;padding:10px 16px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);font-size:14px}
+.form button.add{background:var(--blue2);border-color:var(--blue2);color:#fff}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}.tools input[type=file]{display:none}
+#tr-msg{font-size:14px;color:var(--blue);min-height:22px;margin:10px 0 0}
+#tr-table{display:table;min-width:820px;margin:0}
+#tr-table td select{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:4px}
+#tr-table td.late{color:#b42318;font-weight:700}
+#tr-table button.del{border:0;background:none;color:#b42318;cursor:pointer;font:inherit;font-size:13px}
+.empty{color:var(--muted);padding:14px 0}
+.hero-bul{list-style:none;padding:0;margin:14px 0 22px;display:flex;gap:10px 18px;flex-wrap:wrap}.hero-bul li{margin:0;font-weight:600;color:var(--navy)}.hero-bul li:before{content:"✓ ";color:var(--blue2)}
+.hero-btn{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:600px){.form{grid-template-columns:1fr}}
+</style>
+<style>
+.gen{border:1px solid var(--line);border-radius:16px;padding:22px;margin:26px 0;background:#fff;box-shadow:0 6px 24px rgba(11,23,42,.06)}
+.gen .g{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gen .g label{font-size:13px;font-weight:700;color:var(--navy);display:block}
+.gen .g label small{font-weight:400;color:var(--muted)}
+.gen input[type=text],.gen select,.gen textarea{width:100%;font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;margin-top:3px}
+.gen textarea{min-height:84px;resize:vertical}
+.gen .full{grid-column:1/-1}
+.gen .chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.gen .chips button,.gen .row button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 13px;cursor:pointer;color:var(--ink)}
+.gen .row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
+.gen .row button.pri{background:var(--blue2);border-color:var(--blue2);color:#fff;border-radius:11px;padding:10px 16px}
+.gen .row button.sec{background:#fff;border-radius:11px;padding:10px 16px}
+.gen .out{background:var(--navy);color:#e8fff6;border-radius:12px;padding:14px 16px;margin:16px 0 0;font:14px/1.55 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;min-height:54px}
+.gen .out.post{font-family:"DM Sans",system-ui,sans-serif;font-size:15px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.gen .stat{font-size:13px;color:var(--muted);margin:8px 0 0}
+.gen .stat.warn{color:#b54708}
+.gen .msg{font-size:14px;color:var(--blue);min-height:22px;margin:8px 0 0}
+.gen .hist{margin:16px 0 0;font-size:14px}.gen .hist b{display:block;margin-bottom:4px;color:var(--navy)}
+.gen .hist button{display:block;width:100%;text-align:left;font:inherit;font-size:13px;border:0;border-top:1px solid var(--line);background:none;padding:7px 0;cursor:pointer;color:var(--ink);overflow-wrap:anywhere}
+.gen ul.chk{list-style:none;padding:0;margin:14px 0 0;font-size:14px}.gen ul.chk li{margin:3px 0}
+.gen ul.chk li.ok:before{content:"✓ ";color:#067647;font-weight:700}.gen ul.chk li.no:before{content:"! ";color:#b54708;font-weight:700}
+.gen .ck{display:flex;gap:8px;align-items:center;font-weight:600;font-size:14px}.gen .ck input{width:auto;margin:0}
+@media(max-width:600px){.gen .g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="/en/"><span class="brand-mark">JD</span><span>JobDesk <strong>CRM</strong></span></a>
+<nav class="nav"><a href="/en/">Home</a><a class="lang" href="/strumenti-gratuiti/generatore-ricerche-xray-linkedin/">IT</a><a class="btn" href="#" data-download-link>Download the trial</a></nav>
+</header>
+<main>
+<div class="crumbs"><a href="/en/">Home</a> › X-ray search generator</div>
+<h1>LinkedIn X-ray and boolean search generator</h1>
+<p class="lead">Type the job titles, skills and location and get a ready-to-paste string for Google, Bing or LinkedIn. Free, no sign-up, and nothing is sent anywhere.</p>
+<section class="gen" id="strumento" aria-label="LinkedIn X-ray and boolean search generator">
+<div class="chips"><span style="font-size:14px;color:var(--muted);align-self:center">Examples:</span><button type="button" data-ex="0">Java developer</button><button type="button" data-ex="1">Accountant</button><button type="button" data-ex="2">Project manager</button></div>
+<div class="g">
+<label class="full">Job titles <small>(comma-separated: alternatives (OR))</small><input type="text" id="f-t" placeholder="Java developer, software engineer" autocomplete="off"></label>
+<label>Required skills <small>(all must appear (AND))</small><input type="text" id="f-m" placeholder="Spring Boot, SQL" autocomplete="off"></label>
+<label>Nice-to-have skills <small>(at least one (OR))</small><input type="text" id="f-a" placeholder="Docker, Kubernetes" autocomplete="off"></label>
+<label>Location <small>(alternatives (OR))</small><input type="text" id="f-l" placeholder="London, Manchester" autocomplete="off"></label>
+<label>Exclude <small>(NOT)</small><input type="text" id="f-e" placeholder="intern, internship, junior" autocomplete="off"></label>
+<label class="full">Where to search<select id="f-s"><option value="li">LinkedIn profiles (Google X-ray)</option><option value="liit">LinkedIn profiles, Italy only (it.linkedin.com)</option><option value="gh">GitHub profiles</option><option value="cv">CVs as PDF</option><option value="bool">Plain boolean (LinkedIn Recruiter, job boards)</option></select></label>
+</div>
+<div style="margin-top:16px;font-weight:700;color:var(--navy);font-size:14px">Ready string</div>
+<div class="out" id="out" aria-live="polite"></div>
+<div class="stat" id="stat"></div>
+<div class="row"><button type="button" class="pri" id="b-copy">Copy</button><button type="button" class="sec" id="b-g">Open in Google</button><button type="button" class="sec" id="b-b">Open in Bing</button><button type="button" class="sec" id="b-r">Clear</button></div>
+<div class="msg" id="msg"></div>
+<div class="hist" id="hist" hidden><b>Recent searches (kept only in this browser)</b><div id="hist-l"></div></div>
+</section>
+<h2>How X-ray search works</h2>
+<p>X-ray search uses Google (or Bing) to search inside a single site, usually public LinkedIn profiles, thanks to the <code>site:</code> operator. The generator assembles the operators for you:</p>
+<table><tr><th>Operator</th><th>What it does</th><th>Example</th></tr>
+<tr><td><code>site:</code></td><td>Limits the search to a site or section</td><td><code>site:linkedin.com/in/</code></td></tr>
+<tr><td><code>OR</code></td><td>One word or the other (alternatives)</td><td><code>(Java OR Kotlin)</code></td></tr>
+<tr><td>space / <code>AND</code></td><td>All the words must appear</td><td><code>"Spring Boot" SQL</code></td></tr>
+<tr><td><code>-</code> / <code>NOT</code></td><td>Excludes a word</td><td><code>-intern</code></td></tr>
+<tr><td>quotation marks</td><td>Exact phrase (added automatically to multi-word terms)</td><td><code>"project manager"</code></td></tr>
+<tr><td><code>filetype:pdf</code></td><td>PDF documents only, handy for CVs</td><td><code>filetype:pdf (resume OR cv)</code></td></tr></table>
+<h2>Tips for better results</h2>
+<ul>
+<li><strong>List several equivalent titles.</strong> The same role is written in different ways: "Java developer", "software engineer", "backend developer".</li>
+<li><strong>Keep required skills few.</strong> Every required word narrows the results: start with two or three and add more only if there are too many.</li>
+<li><strong>Use locations as alternatives.</strong> City and region together cover people who write either.</li>
+<li><strong>Exclude the noise.</strong> Intern, internship and junior remove profiles you do not need when you are looking for a senior role.</li>
+<li><strong>Try Bing too.</strong> The two engines index different profiles: the same result may appear on only one.</li>
+<li><strong>Keep the string short.</strong> The counter warns you when it gets too long.</li>
+</ul>
+<h2>What you should know</h2>
+<ul>
+<li>X-ray only finds public profiles that the search engine has indexed: you will not see every LinkedIn member.</li>
+<li>On LinkedIn, full boolean searches work best with Recruiter or Sales Navigator; with a free account the most dependable route is X-ray on Google. The "Plain boolean" option is for those platforms and for job boards.</li>
+<li>If you store a person's data you have privacy duties (GDPR in Europe): inform them, use the data only for recruitment and delete it when it is no longer needed.</li>
+<li>This tool runs entirely in your browser. It does not send your searches anywhere; the last six stay on your device only.</li>
+</ul>
+<p>Learn more: <a href="/en/guides/xray-search-linkedin-recruiters/">guide to LinkedIn X-ray search</a> · <a href="/en/guides/linkedin-messages-recruiters/">6 LinkedIn messages for recruiters</a> · <a href="/en/tools/free-candidate-tracker/">free candidate tracker</a> · <a href="/en/tools/linkedin-job-post-generator/">LinkedIn job post generator</a>.</p><div class="cta"><h2>Found the profile? Don't lose it in a spreadsheet</h2>
+<p>In JobDesk CRM the web search is built into the program: run the search, copy the profile and save it in your pipeline with notes, reminders and ready-made messages. Offline, €79 once, 14-day free trial.</p>
+<p><a class="btn" href="#" data-download-link>Download the free trial</a> &nbsp; <a class="btn sec" href="/demo/">Try the demo in your browser</a></p></div>
+<h2>Frequently asked questions</h2>
+<details open><summary>What is an X-ray search?</summary><p>It is a search on Google or Bing limited to one site with the site: operator. For recruiters it finds public LinkedIn profiles without using LinkedIn's own search, even with a free account.</p></details><details><summary>Is the tool really free?</summary><p>Yes, it is free, with no sign-up and no usage limits.</p></details><details><summary>Is my data saved or sent anywhere?</summary><p>No. Everything runs in your browser. The last six searches stay only on your device and you can remove them by clearing the site's data.</p></details><details><summary>Does it work with LinkedIn Recruiter?</summary><p>Choose "Plain boolean": the string uses AND, OR and NOT without the site: operator and you can paste it into the keyword search. Syntax can vary by platform, so always check the result.</p></details><details><summary>Why do I get so few results?</summary><p>The conditions are probably too tight. Remove a required skill, add other equivalent titles or widen the locations.</p></details><details><summary>Can I save the candidates I find?</summary><p>The generator does not save them. With JobDesk CRM you can keep them in a pipeline with notes, reminders and messages, all offline on your PC.</p></details>
+</main>
+<footer>
+<p>Offline ATS/CRM for recruiters. · <a href="mailto:alessandro.jobdesk@gmail.com">alessandro.jobdesk@gmail.com</a> · <a href="/en/privacy/">Privacy &amp; cookies</a> · <a href="#" id="manage-cookies">Manage cookies</a></p>
+<p>© 2026 JobDesk CRM</p>
+</footer>
+<div id="cookie-banner" class="cookie-banner hidden">
+<p>This site uses Google Analytics to collect anonymous browsing statistics. You can accept or decline. <a href="/en/privacy/">Learn more</a></p>
+<button id="cookie-reject">Decline</button> <button id="cookie-accept">Accept</button>
+</div>
+<script>
+const GA_ID='G-SLMLCSJZ1G';
+const consent=localStorage.getItem('analytics-consent');
+const banner=document.getElementById('cookie-banner');
+function loadGA(){if(window.gaLoaded)return;window.gaLoaded=true;window.dataLayer=window.dataLayer||[];
+function gtag(){window.dataLayer.push(arguments)}window.gtag=gtag;gtag('js',new Date());gtag('config',GA_ID);
+const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);}
+if(consent==='accepted'){loadGA()}else if(!consent){banner.classList.remove('hidden')}
+document.getElementById('cookie-accept').onclick=function(){localStorage.setItem('analytics-consent','accepted');banner.classList.add('hidden');loadGA()};
+document.getElementById('cookie-reject').onclick=function(){localStorage.setItem('analytics-consent','rejected');banner.classList.add('hidden')};
+document.getElementById('manage-cookies').onclick=function(e){e.preventDefault();localStorage.removeItem('analytics-consent');banner.classList.remove('hidden')};
+const DOWNLOAD_URL="https://github.com/AlomCRM/recruiter-crm-updates/releases/download/v3.6.3/Recruiter-CRM-Setup-3.6.3.exe";
+document.querySelectorAll('[data-download-link]').forEach(a=>a.href=DOWNLOAD_URL);
+</script>
+<script>
+(function(){
+var S={"empty": "Fill in at least one field to see the string.", "chars": "characters", "words": "words", "long": "Long string: Google gets less reliable, cut some synonyms.", "copied": "Copied to clipboard.", "noresult": "Nothing to open.", "cvwords": "(resume OR cv OR \"curriculum vitae\")"};var EX={"0": {"t": "Java developer, software engineer, backend developer", "m": "Spring Boot, SQL", "a": "Docker, Kubernetes", "l": "London, Manchester", "e": "intern, internship, junior"}, "1": {"t": "accountant, financial accountant, bookkeeper", "m": "reconciliation", "a": "Xero, SAP, QuickBooks", "l": "Dublin, Cork", "e": "intern, trainee"}, "2": {"t": "project manager, delivery manager", "m": "Agile", "a": "PMP, Scrum, Prince2", "l": "Berlin, Hamburg", "e": "intern, junior"}};
+var $=function(i){return document.getElementById(i)};
+var out=$("out"),stat=$("stat"),msg=$("msg");
+function terms(v){return v.split(/[,;\n]+/).map(function(x){return x.trim()}).filter(Boolean)}
+function q(t){if(/^".*"$/.test(t))return t;return /\s/.test(t)?'"'+t+'"':t}
+function orG(a){a=a.map(q);return a.length>1?"("+a.join(" OR ")+")":(a[0]||"")}
+function build(){
+ var T=terms($("f-t").value),M=terms($("f-m").value),A=terms($("f-a").value),L=terms($("f-l").value),E=terms($("f-e").value),sv=$("f-s").value;
+ var bool=sv==="bool",p=[];
+ if(sv==="li")p.push("site:linkedin.com/in/");
+ if(sv==="liit")p.push("site:it.linkedin.com/in/");
+ if(sv==="gh")p.push("site:github.com");
+ if(sv==="cv")p.push("filetype:pdf "+S.cvwords);
+ if(T.length)p.push(orG(T));
+ M.forEach(function(x){p.push(q(x))});
+ if(A.length)p.push(orG(A));
+ if(L.length)p.push(orG(L));
+ E.forEach(function(x){p.push(bool?"NOT "+q(x):"-"+q(x))});
+ var hasInput=T.length+M.length+A.length+L.length+E.length>0;
+ if(!hasInput)return "";
+ return bool?p.join(" AND ").replace(/ AND NOT /g," NOT "):p.join(" ");
+}
+function render(){
+ var s=build();
+ out.textContent=s||S.empty;
+ if(!s){stat.textContent="";stat.className="stat";return}
+ var w=s.replace(/[()"]/g," ").split(/\s+/).filter(function(x){return x&&x!=="OR"&&x!=="AND"}).length;
+ stat.textContent=s.length+" "+S.chars+" · "+w+" "+S.words;
+ stat.className="stat"+(w>32?" warn":"");
+ if(w>32)stat.textContent+=" — "+S.long;
+}
+["f-t","f-m","f-a","f-l","f-e","f-s"].forEach(function(i){$(i).addEventListener("input",render);$(i).addEventListener("change",render)});
+function flash(t){msg.textContent=t;setTimeout(function(){msg.textContent=""},2500)}
+function getHist(){try{return JSON.parse(localStorage.getItem("jd-xray-hist")||"[]")}catch(e){return[]}}
+function saveHist(){var s=build();if(!s)return;var h=getHist().filter(function(x){return x.s!==s});
+ h.unshift({s:s,f:{t:$("f-t").value,m:$("f-m").value,a:$("f-a").value,l:$("f-l").value,e:$("f-e").value,v:$("f-s").value}});
+ try{localStorage.setItem("jd-xray-hist",JSON.stringify(h.slice(0,6)))}catch(e){}drawHist()}
+function drawHist(){var h=getHist(),box=$("hist"),l=$("hist-l");l.innerHTML="";box.hidden=!h.length;
+ h.forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x.s;b.onclick=function(){fill(x.f);render()};l.appendChild(b)})}
+function fill(f){$("f-t").value=f.t||"";$("f-m").value=f.m||"";$("f-a").value=f.a||"";$("f-l").value=f.l||"";$("f-e").value=f.e||"";if(f.v)$("f-s").value=f.v}
+$("b-copy").onclick=function(){var s=build();if(!s){flash(S.noresult);return}
+ var done=function(){flash(S.copied);saveHist()};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){fb(s);done()})}else{fb(s);done()}};
+function fb(s){var t=document.createElement("textarea");t.value=s;document.body.appendChild(t);t.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild(t)}
+function open_(u){var s=build();if(!s){flash(S.noresult);return}saveHist();window.open(u+encodeURIComponent(s),"_blank","noopener")}
+$("b-g").onclick=function(){open_("https://www.google.com/search?q=")};
+$("b-b").onclick=function(){open_("https://www.bing.com/search?q=")};
+$("b-r").onclick=function(){fill({});render()};
+document.querySelectorAll("[data-ex]").forEach(function(b){b.onclick=function(){var e=EX[b.getAttribute("data-ex")];fill({t:e.t,m:e.m,a:e.a,l:e.l,e:e.e,v:$("f-s").value});render()}});
+drawHist();render();
+})();
+</script>
+</body>
+</html>
