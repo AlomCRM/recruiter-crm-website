@@ -199,7 +199,7 @@ document.querySelectorAll('[data-download-link]').forEach(a=>a.href=DOWNLOAD_URL
 </script>
 <script>
 (function(){
-var S={"empty": "Compila almeno un campo per vedere la stringa.", "chars": "caratteri", "words": "parole", "long": "Stringa lunga: Google diventa meno affidabile, riduci i sinonimi.", "copied": "Copiata negli appunti.", "noresult": "Nessuna ricerca da aprire.", "cvwords": "(cv OR \"curriculum vitae\")"};var EX={"0": {"t": "sviluppatore Java, Java developer, programmatore Java", "m": "Spring Boot, SQL", "a": "Docker, Kubernetes", "l": "Milano, Lombardia", "e": "stage, tirocinio, junior"}, "1": {"t": "contabile, addetto contabilità, accountant", "m": "bilancio", "a": "Zucchetti, SAP, TeamSystem", "l": "Roma, Lazio", "e": "stage, tirocinio"}, "2": {"t": "project manager, responsabile di progetto", "m": "Agile", "a": "PMP, Scrum, Prince2", "l": "Torino, Piemonte", "e": "stage, junior"}};
+var S={"empty": "Compila almeno un campo per vedere la stringa.", "chars": "caratteri", "words": "parole", "long": "Stringa lunga: Google diventa meno affidabile, riduci i sinonimi.", "copied": "Copiata negli appunti.", "noresult": "Nessuna ricerca da aprire.", "cvwords": "(\"curriculum vitae\" OR \"dati personali\" OR \"esperienze lavorative\" OR \"autorizzo il trattamento\")", "lr": "lang_it"};var EX={"0": {"t": "sviluppatore Java, Java developer, programmatore Java", "m": "Spring Boot, SQL", "a": "Docker, Kubernetes", "l": "Milano, Lombardia", "e": "stage, tirocinio, junior"}, "1": {"t": "contabile, addetto contabilità, accountant", "m": "bilancio", "a": "Zucchetti, SAP, TeamSystem", "l": "Roma, Lazio", "e": "stage, tirocinio"}, "2": {"t": "project manager, responsabile di progetto", "m": "Agile", "a": "PMP, Scrum, Prince2", "l": "Torino, Piemonte", "e": "stage, junior"}};
 var $=function(i){return document.getElementById(i)};
 var out=$("out"),stat=$("stat"),msg=$("msg");
 function terms(v){return v.split(/[,;\n]+/).map(function(x){return x.trim()}).filter(Boolean)}
@@ -243,8 +243,8 @@ $("b-copy").onclick=function(){var s=build();if(!s){flash(S.noresult);return}
  var done=function(){flash(S.copied);saveHist()};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){fb(s);done()})}else{fb(s);done()}};
 function fb(s){var t=document.createElement("textarea");t.value=s;document.body.appendChild(t);t.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild(t)}
-function open_(u){var s=build();if(!s){flash(S.noresult);return}saveHist();window.open(u+encodeURIComponent(s),"_blank","noopener")}
-$("b-g").onclick=function(){open_("https://www.google.com/search?q=")};
+function open_(u,g){var s=build();if(!s){flash(S.noresult);return}saveHist();var x=(g&&$("f-s").value==="cv"&&S.lr)?"&lr="+S.lr:"";window.open(u+encodeURIComponent(s)+x,"_blank","noopener")}
+$("b-g").onclick=function(){open_("https://www.google.com/search?q=",1)};
 $("b-b").onclick=function(){open_("https://www.bing.com/search?q=")};
 $("b-r").onclick=function(){fill({});render()};
 document.querySelectorAll("[data-ex]").forEach(function(b){b.onclick=function(){var e=EX[b.getAttribute("data-ex")];fill({t:e.t,m:e.m,a:e.a,l:e.l,e:e.e,v:$("f-s").value});render()}});
