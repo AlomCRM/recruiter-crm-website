@@ -76,7 +76,7 @@ footer a{color:#9aabbc}footer a:hover{color:#fff}
 <div class="crumbs"><a href="/en/">Home</a> › Privacy and cookie policy</div>
 <h1>Privacy and cookie policy</h1>
 <p class="lead">What data this site collects, why, for how long, and how you can exercise your rights.</p>
-<p class="meta">Last updated: 6 October 2026</p>
+<p class="meta">Last updated: 13 December 2026</p>
 
 <h2>1. Who is the data controller</h2>
 <p>The data controller is <strong>Alessandro</strong>, developer and operator of the JobDesk CRM software and the jobdeskcrm.com website. You can contact me about anything concerning your data at <a href="mailto:alessandro.jobdesk@gmail.com">alessandro.jobdesk@gmail.com</a>.</p>
@@ -113,6 +113,7 @@ footer a{color:#9aabbc}footer a:hover{color:#fff}
 <h2>5. Who I share data with and where it is processed</h2>
 <p>Data may be processed by the providers I use: <strong>Google</strong> (Analytics and YouTube), <strong>GitHub</strong> (hosting of the site and downloadable files) and <strong>Lemon Squeezy</strong> (payments and licenses). Some of these providers are based in the United States: transfers rely on the safeguards in their contracts (for example the EU-US Data Privacy Framework or standard contractual clauses).</p>
 <p><strong>Data you enter in the program does not pass through me</strong>: JobDesk CRM works offline, and candidates, sheets and settings stay on your computer.</p>
+<p>The program includes an <strong>optional</strong> feature called Team. It is <strong>off by default</strong>: if you turn it on, contact data (date, candidate, city, role, outcome and recruiter name) is written to a shared folder or a Google Sheet <strong>chosen and controlled by you and your team</strong>. By default only candidates' initials appear; full data (name, email, phone) only if you choose it and confirm. You can exclude any candidate from sharing. <strong>This data does not pass through me</strong> and I do not receive it: you (or your organisation) are the controller for that processing and must inform candidates and have a suitable legal basis. The Google Sheet remains subject to Google's terms.</p>
 
 <h2>6. Your rights</h2>
 <p>You can request access to your data, rectification, erasure, restriction of processing, portability, and you can object to processing. Where processing is based on consent, you can withdraw it at any time without affecting what happened before. Write to <a href="mailto:alessandro.jobdesk@gmail.com">alessandro.jobdesk@gmail.com</a>. You also have the right to lodge a complaint with your data protection authority (in Italy, the <a href="https://www.garanteprivacy.it" rel="noopener">Garante per la protezione dei dati personali</a>).</p>
@@ -140,7 +141,7 @@ if(consent==='accepted'){loadGA()}else if(!consent){banner.classList.remove('hid
 document.getElementById('cookie-accept').onclick=function(){localStorage.setItem('analytics-consent','accepted');banner.classList.add('hidden');loadGA()};
 document.getElementById('cookie-reject').onclick=function(){localStorage.setItem('analytics-consent','rejected');banner.classList.add('hidden')};
 document.getElementById('manage-cookies').onclick=function(e){e.preventDefault();localStorage.removeItem('analytics-consent');banner.classList.remove('hidden')};
-const DOWNLOAD_URL="https://github.com/AlomCRM/recruiter-crm-updates/releases/download/v3.6.3/Recruiter-CRM-Setup-3.6.3.exe";
+const DOWNLOAD_URL="https://github.com/AlomCRM/recruiter-crm-updates/releases/download/v3.8.2/JobDesk-CRM-Setup-3.8.2.exe";
 document.querySelectorAll('[data-download-link]').forEach(a=>a.href=DOWNLOAD_URL);
 </script>
 </body>

@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jobdeskcrm.com/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/" />
   </url>
   <url>
     <loc>https://jobdeskcrm.com/en/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/" />
@@ -212,4 +212,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/strumenti-gratuiti/generatore-annuncio-linkedin/" />
   </url>
       
+  <url>
+    <loc>https://jobdeskcrm.com/guide/pianificare-colloqui-selezione/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/pianificare-colloqui-selezione/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/plan-job-interviews/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/pianificare-colloqui-selezione/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/guides/plan-job-interviews/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/pianificare-colloqui-selezione/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/plan-job-interviews/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/pianificare-colloqui-selezione/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/guide/gestire-clienti-e-aziende-recruiter/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/gestire-clienti-e-aziende-recruiter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/manage-clients-and-partners-recruiters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/gestire-clienti-e-aziende-recruiter/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/guides/manage-clients-and-partners-recruiters/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/gestire-clienti-e-aziende-recruiter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/manage-clients-and-partners-recruiters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/gestire-clienti-e-aziende-recruiter/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/guide/evitare-doppio-contatto-candidati-team/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/evitare-doppio-contatto-candidati-team/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/avoid-duplicate-candidate-outreach-team/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/evitare-doppio-contatto-candidati-team/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/guides/avoid-duplicate-candidate-outreach-team/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/evitare-doppio-contatto-candidati-team/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/avoid-duplicate-candidate-outreach-team/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/evitare-doppio-contatto-candidati-team/" />
+  </url>
 </urlset>
