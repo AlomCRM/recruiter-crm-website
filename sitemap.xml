@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jobdeskcrm.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/" />
   </url>
   <url>
     <loc>https://jobdeskcrm.com/en/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/" />
@@ -86,28 +86,28 @@
   </url>
   <url>
     <loc>https://jobdeskcrm.com/guide/gestire-candidati/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/gestire-candidati/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/manage-candidates/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/gestire-candidati/" />
   </url>
   <url>
     <loc>https://jobdeskcrm.com/en/guides/manage-candidates/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/gestire-candidati/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/manage-candidates/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/gestire-candidati/" />
   </url>
   <url>
     <loc>https://jobdeskcrm.com/guide/pipeline-di-selezione/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/pipeline-di-selezione/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/recruiting-pipeline-stages/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/pipeline-di-selezione/" />
   </url>
   <url>
     <loc>https://jobdeskcrm.com/en/guides/recruiting-pipeline-stages/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/pipeline-di-selezione/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/recruiting-pipeline-stages/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/pipeline-di-selezione/" />
@@ -253,5 +253,19 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/evitare-doppio-contatto-candidati-team/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/avoid-duplicate-candidate-outreach-team/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/evitare-doppio-contatto-candidati-team/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/guide/statistiche-assunzioni-recruiter/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/statistiche-assunzioni-recruiter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/hiring-metrics-recruiters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/statistiche-assunzioni-recruiter/" />
+  </url>
+  <url>
+    <loc>https://jobdeskcrm.com/en/guides/hiring-metrics-recruiters/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://jobdeskcrm.com/guide/statistiche-assunzioni-recruiter/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobdeskcrm.com/en/guides/hiring-metrics-recruiters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jobdeskcrm.com/guide/statistiche-assunzioni-recruiter/" />
   </url>
 </urlset>
